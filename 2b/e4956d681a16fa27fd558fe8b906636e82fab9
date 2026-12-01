@@ -1,0 +1,31 @@
+.dockerignore
+  s_0a23946917768f::t_bf02b4f65242bc 1-4
+.gitattributes
+  s_0a23946917768f::t_75f59c6a90f90b 1-2
+.gitignore
+  s_0a23946917768f::t_03b39803b6ec76 1-3
+Dockerfile
+  s_0a23946917768f::t_d1edfca141131e 1-10
+README.md
+  s_0a23946917768f::t_fd21e604df56d7 1-9
+SHA256SUMS.txt
+  s_0a23946917768f::t_ae22fba6de559e 1-24
+release.json
+  s_0a23946917768f::t_ee67861322bf6c 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2be4956d681a16fa27fd558fe8b906636e82fab9",
+  "prompts": {},
+  "sessions": {
+    "s_0a23946917768f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2302f-f840-7101-b715-b1e47bdaf00c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "DrMachiavel <36016658+DrMachiavel@users.noreply.github.com>"
+    }
+  }
+}
