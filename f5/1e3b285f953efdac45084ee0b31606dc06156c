@@ -1,0 +1,21 @@
+SHA256SUMS.txt
+  s_0a23946917768f::t_cd70327ec3af8e 3-11,14,16-21,25
+release.json
+  s_0a23946917768f::t_c6e7b44fef6c6c 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f51e3b285f953efdac45084ee0b31606dc06156c",
+  "prompts": {},
+  "sessions": {
+    "s_0a23946917768f": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2302f-f840-7101-b715-b1e47bdaf00c",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "DrMachiavel <36016658+DrMachiavel@users.noreply.github.com>"
+    }
+  }
+}
