@@ -1,7 +1,6 @@
 {
-  "source_commit": "f6dd29d2fd28d5c2f7082efd195e0e5b9cdcd6bd",
+  "source_commit": "c28f57558bc77adb8a68b22c6979c89581d7f421",
   "platform": "linux/amd64",
   "version": "0.1.0",
-  "build_method": "Local Rust1.100.1/cargo-zigbuild0.24.1/Zig0.15.2,glibc2.28; frontend followup clears completed auth mode",
-  "backend_source_commit": "9b26cafc81d1bdc84463304636d418403ed09f10"
+  "build_method": "Local Rust1.100.1/cargo-zigbuild0.24.1/Zig0.15.2,glibc2.28"
 }
