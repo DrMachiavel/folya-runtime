@@ -1,7 +1,6 @@
 {
-  "source_commit": "f1500f4940d9c165508729a1a816f286030f9931",
+  "source_commit": "cce11c58b0bcb9e9529faeb481661cc95facbe8b",
   "platform": "linux/amd64",
   "version": "0.1.0",
-  "build_method": "Local Rust1.100.1/cargo-zigbuild0.24.1/Zig0.15.2,glibc2.28; frontend-only copy simplification, unchanged tested backend",
-  "backend_source_commit": "bbb6bc8ff63b4becbee64e5e64190999079ac826"
+  "build_method": "Local Rust1.100.1/cargo-zigbuild0.24.1/Zig0.15.2,glibc2.28"
 }
