@@ -1,5 +1,5 @@
 {
-  "source_commit": "c28f57558bc77adb8a68b22c6979c89581d7f421",
+  "source_commit": "bbb6bc8ff63b4becbee64e5e64190999079ac826",
   "platform": "linux/amd64",
   "version": "0.1.0",
   "build_method": "Local Rust1.100.1/cargo-zigbuild0.24.1/Zig0.15.2,glibc2.28"
