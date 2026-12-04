@@ -1,6 +1,8 @@
 {
-  "source_commit": "008da63d7a3a1914e2154ccf214eaf69c00855fb",
+  "source_commit": "d455aa929dc6449b0fe50cb09ce224e999fdcb6a",
   "platform": "linux/amd64",
   "version": "0.1.0",
-  "build_method": "Local Rust1.100.1/cargo-zigbuild0.24.1/Zig0.15.2,glibc2.28"
+  "desktop_version": "0.2.1",
+  "build_method": "Validated unchanged Linux backend; frontend built locally with Node22",
+  "backend_source_commit": "a0fa177a8401c8c169ae2105f47d36128bb4c249"
 }

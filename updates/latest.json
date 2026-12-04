@@ -1,0 +1,11 @@
+{
+  "version": "0.2.1",
+  "notes": "Desktop updates, current interface and reliability improvements.",
+  "pub_date": "2026-12-04T15:39:13.253Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUcFp3c1crWkJBbkRRazBTK2tYWXNpTzViK3R2ajFtNEV2K3BTblpqbzdNd3RzUTVzQlFQazVQcWNwYkZhMHZGRG5CVXhiSFUyRGcwVTdLaUx5MXRUVXkxaTV0V0M1OXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk4NzQ5CWZpbGU6Rm9seWEuYXBwLnRhci5negl2ZXJzaW9uOjAuMi4xClB3UitvZVFURmhpam9EWUs0NkVhdzlZalI0Z0x2Rnl2VCtFZERqT2JCajliZWZMZEZOMHJQY1FsSnJ0a0JXaThtMy9IRTFqZ053Qng1ZUVkMkRvb0NBPT0K",
+      "url": "https://github.com/DrMachiavel/folya-runtime/releases/download/desktop-v0.2.1/Folya.app.tar.gz"
+    }
+  }
+}
